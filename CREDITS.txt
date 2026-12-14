@@ -1,0 +1,16 @@
+Independent design concept by Adarsh Pratap. Unofficial design preview.
+Photography and historical material via Lowestoft Town Council. Clock photograph by Julian Claxton. Rights remain with their respective owners. Image rights are excluded from any licence to reuse the code. The clock tower mark and postcard stamp are original concept graphics.
+https://lowestofttowncouncil.gov.uk/council-services/the-town-hall/
+https://lowestofttowncouncil.gov.uk/council-services/the-town-hall/history-of-lowestoft-town-hall/
+Bodoni Moda and Public Sans are provided under the included OFL licences.
+0.jpg https://lowestofttowncouncil.gov.uk/wp-content/uploads/2025/03/Lowestoft-Town-Hall-faq.jpg
+1.jpg https://lowestofttowncouncil.gov.uk/wp-content/uploads/2025/03/Town-hall-designs.jpg
+8.jpg https://lowestofttowncouncil.gov.uk/wp-content/uploads/2026/01/Lowestoft-Town-Council__Z771310-scaled.jpg
+9.png https://lowestofttowncouncil.gov.uk/wp-content/uploads/2026/01/Stained-Glass-Website.png
+10.jpeg https://lowestofttowncouncil.gov.uk/wp-content/uploads/2025/03/image.jpeg
+11.jpg https://lowestofttowncouncil.gov.uk/wp-content/uploads/2025/06/Town-Hall_DJI_20250410131612_0002_D-scaled.jpg
+Bodoni.ttf https://raw.githubusercontent.com/google/fonts/main/ofl/bodonimoda/BodoniModa%5Bopsz,wght%5D.ttf
+OFL-Bodoni.txt https://raw.githubusercontent.com/google/fonts/main/ofl/bodonimoda/OFL.txt
+Public.ttf https://raw.githubusercontent.com/google/fonts/main/ofl/publicsans/PublicSans%5Bwght%5D.ttf
+OFL-Public.txt https://raw.githubusercontent.com/google/fonts/main/ofl/publicsans/OFL.txt
+

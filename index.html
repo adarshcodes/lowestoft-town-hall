@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lowestoft Town Hall • Design preview</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body><div style="text-align:center;background:#123f43;color:#fbf7ee;font-size:12px;padding:5px 8px">Independent design preview · Sample events and bookings</div>
+<a class="skip" href="#content">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="tower" viewBox="0 0 50 68">
+<g fill="none" stroke="currentColor" stroke-width="1.6">
+<path d="M24 1v10M20 5h8M5 18l19-8 20 8zM5 21h39M8 22v22h33V22M11 22v21m27 0V22M5 47h39M8 50v15m33 0V50M2 65h45M14 65V55a3 3 0 0 1 6 0v10m9 0V55a3 3 0 0 1 6 0v10M24.5 65V50"/>
+<circle cx="24.5" cy="32.5" r="8.3"/><path d="M24.5 26v7l5 2M14 18l10-8 11 8M9 50h32"/>
+</g></symbol>
+<symbol id="arrow" viewBox="0 0 28 18"><path d="M1 9h25m-8-8 8 8-8 8" stroke="currentColor" stroke-width="1.6" fill="none"/></symbol>
+</defs></svg>
+<header class="wrap"><a class="logo" href="#home"><svg aria-hidden="true"><use href="#tower"/></svg><span>Lowestoft<small>Town Hall</small></span></a>
+<button id="menu" aria-controls="nav" aria-expanded="false">Menu</button>
+<nav id="nav"><a href="#events">What’s on</a><a href="#heritage">Heritage</a><a href="#archive">Archive</a><a href="#visit">Plan your visit</a></nav>
+<a href="#hire" class="btn">Hire a space <i></i></a></header>
+<main id="content" tabindex="-1">
+<section id="home">
+<div class="sea">
+<svg class="tides" aria-hidden="true" viewBox="0 0 1440 320" preserveAspectRatio="none"><g id="waves"></g></svg>
+<div class="hero wrap"><div class="intro">
+<div class="label"><b>✦</b> Spring 2027 reopening</div>
+<h1>Lowestoft<br>Town Hall</h1>
+<p>Our clock is back. Soon the doors will open, too. Join us on the High Street for exhibitions, workshops and a look inside the restored Town Hall.</p>
+<div class="actions"><a class="btn" href="#events">What’s on <i></i></a><a class="link" href="#visit">Plan your visit</a></div></div>
+<div class="gallery" role="region" aria-label="From the collection">
+<div class="postcard"><img id="heroImage" src="assets/10.jpeg" alt="Old postcard of the Town Hall and High Street"></div>
+<svg class="stamp" viewBox="0 0 206 144" aria-hidden="true">
+<defs><path id="ring" d="M85 71a48 48 0 1 1 96 0a48 48 0 1 1-96 0"/></defs>
+<g fill="none" stroke="currentColor" stroke-width="2"><circle cx="133" cy="71" r="64"/><circle cx="133" cy="71" r="59"/><circle cx="133" cy="71" r="40"/>
+<path d="M0 76q20-14 43 0t43 0M0 85q20-14 43 0t43 0M0 94q20-14 43 0t43 0M0 103q20-14 43 0t43 0"/>
+<path d="M108 68q14-5 26 7 6-18 24-20-19 6-23 25-10-12-27-12Z" fill="currentColor"/></g>
+<text fill="currentColor" font-size="14.5" letter-spacing="2.65" font-weight="700"><textPath href="#ring">LOWESTOFT • SUFFOLK • 1860 • </textPath></text>
+</svg>
+<div class="caption"><button id="caption" title="View photograph and credits" aria-live="polite">Town Hall and High Street</button><button id="prev" aria-label="Previous photograph"><i></i></button><span id="counter">1 / 4</span><button id="next" aria-label="Next photograph"><i></i></button></div>
+</div></div>
+</div><div class="wrap panel"><div class="row"><div><div class="label">Opening season preview</div><h2>What’s on</h2></div><a href="#events" class="link">All events <i></i></a></div>
+<div class="grid" id="highlights"></div></div>
+<div class="heritage-feature"><div class="wrap split"><img src="assets/9.png" alt="Details of the glass in the Council Chamber"><div><div class="label">From the collection</div><h2>Look closer at the glass</h2><p>When the High Street was widened, much of the Town Hall was rebuilt. The Council Chamber survived, along with the stained glass designed by John Thomas.</p><div class="actions"><button class="btn" data-photo="2">See the window <i></i></button><a class="link" href="#heritage">Explore the town</a></div></div></div></div>
+</section>
+<section id="events" class="wrap page" hidden><h1>What’s on</h1><p>Preview the opening season. All events, dates and ticket prices are illustrative.</p><div class="filters" id="categories"></div><div class="grid" id="list"></div></section>
+<section id="hire" class="wrap page" hidden><h1>Hire a space</h1><p>Plan a meeting, a ceremony or a day at a shared desk. These are sample spaces, rates and times. No payment or reservation will be made.</p>
+<div class="split"><form id="booking"><fieldset class="wide"><legend>Choose a space</legend><div id="spaces"></div></fieldset>
+<label hidden>Space<select name="room"><option>Council Chamber</option><option>Meeting room</option><option>Coworking desk</option></select></label>
+<label>Preferred date<input type="date" name="day" required min="2027-05-01" value="2027-05-15"></label><label hidden>Time slot<select name="slot"><option>09:00 – 12:00</option><option>13:00 – 16:00</option><option>18:00 – 21:00</option></select></label>
+<label>People<input type="number" name="people" min="1" value="12" required></label>
+<fieldset class="wide"><legend>Choose a three-hour session</legend><div id="slots"></div></fieldset><label>Customer<select name="group"><option>Standard</option><option>Community group</option></select></label>
+<label>Catering per person<select name="food"><option value="0">No catering</option><option value="4">Tea &amp; biscuits · £4</option><option value="14">Lunch &amp; drinks · £14</option></select></label>
+<button class="btn wide" id="review">Review booking <i></i></button></form>
+<aside class="summary"><img id="roomImg" alt=""><div id="estimate" aria-live="polite"></div></aside></div></section>
+<section id="heritage" class="wrap page" hidden><h1>Explore Lowestoft</h1><p>Select a numbered stop on the map or choose a place from the list. This illustrated guide isn’t to scale.</p>
+<div class="split"><div class="map">
+<svg viewBox="0 0 500 360" aria-hidden="true"><rect width="500" height="360" fill="#c5deda"/>
+<path fill="#ede2c8" d="M0 0H342Q365 95 411 166L374 226H226Q148 188 0 165ZM0 220Q105 194 223 241H378L332 360H0Z"/>
+<path d="M210 0L277 104 278 228M279 236L218 360M0 109L342 104M110 0L127 178M0 280L357 295M100 212L115 360M0 58L327 53 364 149 334 222M16 156L240 125 278 179M0 335L338 329" stroke="#fff9" stroke-width="7" fill="none"/>
+<path d="M85 240L261 252 313 151 288 69 326 43" fill="none" stroke="#813321" stroke-dasharray="4 5" stroke-width="2"/>
+<g fill="#264c51" font-size="14"><text x="18" y="197">Oulton Broad</text><text x="399" y="270">North Sea</text><text x="35" y="40">N ↑</text><text x="132" y="88">Sparrow’s Nest</text><text x="140" y="317">Kirkley</text></g></svg>
+<div id="markers"></div></div><div><div id="places"></div><div id="place"></div><button class="btn" id="addStop">Add to my visit</button></div></div>
+<div class="plan" id="plan" hidden></div><div class="panel"><h2>Through the years</h2><div class="filters" id="years"></div><p id="story" aria-live="polite"></p><a href="#archive" class="link">Browse the archive <i></i></a></div></section>
+<section id="archive" class="wrap page" hidden><h1>Town Hall archive</h1><p>A selection from the Town Council’s published project material.</p><label>Search the collection<input type="search" id="search" placeholder="Try clock, glass or High Street"></label><div class="filters" id="topics"></div><div id="results" aria-live="polite" class="grid"></div></section>
+<section id="visit" class="wrap page" hidden><h1>Plan your visit</h1><div id="visitPlan" class="plan" hidden></div><div class="split"><div><h2>High Street, Lowestoft</h2><p>The Town Hall is due to reopen in spring 2027. Check the council’s project page for confirmed opening hours and access arrangements before travelling.</p>
+<div class="actions"><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Lowestoft+Town+Hall+High+Street" target="_blank" rel="noopener">Get directions <i></i></a><a href="#heritage" class="link">Nearby museums</a></div>
+<h3>Access, ceremonies &amp; volunteering</h3><p>For step-free access details, ceremony enquiries or opportunities to help with the collection, contact Lowestoft Town Council.</p><a class="link" href="mailto:admin@lowestofttowncouncil.gov.uk">admin@lowestofttowncouncil.gov.uk</a></div><img src="assets/11.jpg" alt="Aerial view of restoration work at the Town Hall"></div></section>
+</main>
+<footer><div class="wrap"><strong>Lowestoft Town Hall</strong><span>Independent design preview by Adarsh Pratap</span><a href="https://lowestofttowncouncil.gov.uk/council-services/the-town-hall/" target="_blank" rel="noopener">Official project updates ↗</a><a href="#archive">Image credits</a></div></footer>
+<dialog aria-labelledby="subject"><button class="close" aria-label="Close">×</button><div id="detail"></div></dialog>
+</body></html>
+
+
